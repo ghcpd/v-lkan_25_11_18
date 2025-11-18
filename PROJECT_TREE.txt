@@ -1,0 +1,45 @@
+v-lkan_25_11_18/
+│
+├── README.md                          # Main project README
+├── PROJECT_TREE.txt                   # This file - project structure
+│
+├── quote-generator/                   # Quote Generator Web Application
+│   ├── index.html                    # Main HTML file
+│   ├── styles.css                    # CSS styling
+│   ├── quotes.js                     # Quote database and utilities
+│   ├── app.js                        # Main application logic
+│   └── README.md                     # Quote generator documentation
+│
+└── entity-relation-extraction/        # Entity/Relation Extraction Project
+    ├── src/                          # Source code
+    │   ├── __init__.py              # Package initialization
+    │   └── extractor.py             # Core extraction modules
+    │
+    ├── tests/                        # Test suite
+    │   ├── __init__.py              # Test package initialization
+    │   └── test_extractor.py        # Unit tests (pytest)
+    │
+    ├── scripts/                      # Utility scripts
+    │   ├── __init__.py              # Scripts package initialization
+    │   └── generate_report.py       # Test report generator
+    │
+    ├── data/                         # Data directories
+    │   ├── input/                   # Input text files (created by setup.sh)
+    │   └── output/                  # Extraction results (created by setup.sh)
+    │
+    ├── reports/                      # Generated reports (created by run_test.sh)
+    │   ├── coverage/                # HTML coverage reports
+    │   ├── coverage.json            # Coverage data (JSON)
+    │   └── test_report.json         # Test execution report
+    │
+    ├── logs/                         # Application logs (created by setup.sh)
+    │
+    ├── requirements.txt              # Python dependencies (pytest, pytest-cov)
+    ├── Dockerfile                   # Docker configuration
+    ├── setup.sh                     # Setup script (install deps, run tests)
+    ├── run_test.sh                  # E2E test runner (pytest with coverage)
+    ├── test_report_template.json    # Report template for evaluation
+    ├── example.py                   # Example usage script
+    ├── README.md                    # Main documentation
+    └── PROJECT_STRUCTURE.md         # Detailed structure documentation
+

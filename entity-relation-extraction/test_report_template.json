@@ -1,0 +1,41 @@
+{
+  "project": "Entity and Relation Extraction Evaluation",
+  "version": "1.0.0",
+  "timestamp": "",
+  "test_summary": {
+    "total_tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 0.0
+  },
+  "coverage": {
+    "total_lines": 0,
+    "covered_lines": 0,
+    "coverage_percentage": 0.0
+  },
+  "test_results": [
+    {
+      "test_name": "",
+      "status": "",
+      "duration": 0.0,
+      "error_message": null
+    }
+  ],
+  "entity_extraction_metrics": {
+    "total_entities_extracted": 0,
+    "entities_by_type": {},
+    "average_confidence": 0.0
+  },
+  "relation_extraction_metrics": {
+    "total_relations_extracted": 0,
+    "relations_by_type": {},
+    "average_confidence": 0.0
+  },
+  "performance_metrics": {
+    "average_extraction_time_ms": 0.0,
+    "max_extraction_time_ms": 0.0,
+    "min_extraction_time_ms": 0.0
+  }
+}
+
