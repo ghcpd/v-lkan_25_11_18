@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enterprise Quote Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="quote-app">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Enterprise Insights</p>
+          <h1>Random Quote Generator</h1>
+          <p class="lead">
+            Generate thoughtful, themed quotes from leaders and innovation partners, then
+            curate your own favorites directly in the browser.
+          </p>
+        </div>
+      </header>
+
+      <section class="controller">
+        <label for="themeSelect">Filter by theme</label>
+        <div class="controller-grid">
+          <select id="themeSelect">
+            <option value="all">All Themes</option>
+            <option value="inspirational">Inspirational</option>
+            <option value="humor">Humor</option>
+            <option value="love">Love</option>
+            <option value="innovation">Innovation</option>
+          </select>
+          <button id="generateBtn" class="primary">Generate Quote</button>
+        </div>
+      </section>
+
+      <section class="quote-panel" aria-live="polite">
+        <p class="quote" id="quoteText">Press "Generate Quote" to begin.</p>
+        <p class="meta" id="quoteMeta"></p>
+        <button id="favoriteBtn" class="secondary" disabled>Favorite</button>
+      </section>
+
+      <section class="favorites">
+        <div class="favorites-header">
+          <h2>Your Favorites</h2>
+          <p>Saved locally so you can keep the inspiration at hand.</p>
+        </div>
+        <ul id="favoritesList" class="favorites-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

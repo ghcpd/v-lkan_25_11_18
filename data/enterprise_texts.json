@@ -1,0 +1,41 @@
+[
+  {
+    "id": "doc_1",
+    "text": "At Meridian Controls, CEO Ava Patel outlined the new enterprise AI roadmap before signing the partnership with Northwind Labs.",
+    "entities": [
+      {"text": "Meridian Controls", "label": "ORG", "start": 3, "end": 19},
+      {"text": "Ava Patel", "label": "PERSON", "start": 25, "end": 34},
+      {"text": "Northwind Labs", "label": "ORG", "start": 96, "end": 112}
+    ],
+    "relations": [
+      {"label": "LEADS", "head": {"text": "Ava Patel", "label": "PERSON"}, "tail": {"text": "Meridian Controls", "label": "ORG"}},
+      {"label": "PARTNERS_WITH", "head": {"text": "Meridian Controls", "label": "ORG"}, "tail": {"text": "Northwind Labs", "label": "ORG"}}
+    ]
+  },
+  {
+    "id": "doc_2",
+    "text": "Palo Alto Security hired DataClear analyst Jordan Lee to design the quarterly risk dashboard for new retail accounts.",
+    "entities": [
+      {"text": "Palo Alto Security", "label": "ORG", "start": 0, "end": 20},
+      {"text": "Jordan Lee", "label": "PERSON", "start": 38, "end": 48},
+      {"text": "DataClear", "label": "ORG", "start": 24, "end": 33}
+    ],
+    "relations": [
+      {"label": "HIRES", "head": {"text": "Palo Alto Security", "label": "ORG"}, "tail": {"text": "Jordan Lee", "label": "PERSON"}},
+      {"label": "EMPLOYS_CONSULTANT", "head": {"text": "Palo Alto Security", "label": "ORG"}, "tail": {"text": "DataClear", "label": "ORG"}}
+    ]
+  },
+  {
+    "id": "doc_3",
+    "text": "The innovation summit in Zurich featured keynote speaker Dr. Laila Rios and partners from Vertex Biotech announcing an analytics integration.",
+    "entities": [
+      {"text": "Zurich", "label": "GPE", "start": 27, "end": 33},
+      {"text": "Dr. Laila Rios", "label": "PERSON", "start": 60, "end": 74},
+      {"text": "Vertex Biotech", "label": "ORG", "start": 97, "end": 112}
+    ],
+    "relations": [
+      {"label": "SPEAKS_AT", "head": {"text": "Dr. Laila Rios", "label": "PERSON"}, "tail": {"text": "Zurich", "label": "GPE"}},
+      {"label": "COLLABORATES", "head": {"text": "Vertex Biotech", "label": "ORG"}, "tail": {"text": "Dr. Laila Rios", "label": "PERSON"}}
+    ]
+  }
+]

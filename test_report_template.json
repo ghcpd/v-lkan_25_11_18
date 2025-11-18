@@ -1,0 +1,14 @@
+{
+  "project": "Enterprise Entity & Relation Evaluation",
+  "description": "Baseline evaluation run for entity and relation extraction on semi-structured enterprise text.",
+  "metrics": [
+    {"name": "entity_precision", "description": "Precision for entity extraction"},
+    {"name": "entity_recall", "description": "Recall for entity extraction"},
+    {"name": "entity_f1", "description": "F1 for entity extraction"},
+    {"name": "relation_precision", "description": "Precision for relation extraction"},
+    {"name": "relation_recall", "description": "Recall for relation extraction"},
+    {"name": "relation_f1", "description": "F1 for relation extraction"}
+  ],
+  "run_id": "{{ run_id }}",
+  "timestamp": "{{ timestamp }}"
+}

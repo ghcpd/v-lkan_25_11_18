@@ -1,0 +1,22 @@
+v-lkan_25_11_18/
+├── README.md
+├── Dockerfile
+├── setup.sh
+├── run_test.sh
+├── requirements.txt
+├── project_structure.txt
+├── test_report_template.json
+├── data/
+│   ├── enterprise_texts.json
+│   └── enterprise_predictions.json
+├── src/
+│   ├── __init__.py
+│   ├── evaluation.py
+│   └── run_pipeline.py
+├── tests/
+│   └── test_eval.py
+├── web/
+│   ├── index.html
+│   ├── styles.css
+│   └── app.js
+└── reports/
