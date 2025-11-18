@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Random Quote Generator</h1>
+            <p class="subtitle">Discover inspiring, humorous, and loving quotes</p>
+        </header>
+
+        <div class="controls">
+            <div class="theme-selector">
+                <label for="theme-select">Filter by Theme:</label>
+                <select id="theme-select">
+                    <option value="all">All Themes</option>
+                    <option value="inspirational">Inspirational</option>
+                    <option value="humor">Humor</option>
+                    <option value="love">Love</option>
+                </select>
+            </div>
+            <button id="generate-btn" class="btn btn-primary">Generate Quote</button>
+        </div>
+
+        <div class="quote-display" id="quote-display">
+            <p class="placeholder">Click "Generate Quote" to get started!</p>
+        </div>
+
+        <div class="actions" id="actions" style="display: none;">
+            <button id="favorite-btn" class="btn btn-secondary">
+                <span class="icon">❤️</span> Add to Favorites
+            </button>
+        </div>
+
+        <div class="favorites-section">
+            <h2>Your Favorite Quotes</h2>
+            <div id="favorites-list" class="favorites-list">
+                <p class="empty-message">No favorite quotes yet. Start adding some!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="quotes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
